@@ -1,4 +1,4 @@
-Hola
+# Hola
 
 Pensando como podría colaborar mientras nuestros amigos trabajan en el desarrollo de la placa y del entorno, he pensado abrir este hilo para ir contando un poquito de la teoría de la placa y su funcionamiento.
 Os anima a poner comentarios y preguntas (y corregidme si algo interpreto mal o olvidara)... gracias y vamos a por el Open Knowledge ("el conocimiento pertenece a la humanidad"... como diría Obijuan)  :-)
