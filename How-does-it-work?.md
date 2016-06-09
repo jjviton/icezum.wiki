@@ -83,7 +83,7 @@ Notar que los canal P, trabajan con tensiones negativas, es decir que si Vgs es 
 Esta etapa consigue que la tensión de entrada pase al punto etiquetado como ‘Power’ o que en este punto no tengamos tensión. (vamos, un interruptor chulo)
 
  
-Fase 2: Protección contra inversión de polaridad. [añadir comentarios de Eladio]
+## Fase 2: Protección contra inversión de polaridad. [añadir comentarios de Eladio]
 
 
 
@@ -98,7 +98,7 @@ Fase 2: Protección contra inversión de polaridad. [añadir comentarios de Elad
 
  
 
-
+## Fase 4: Comutador entre Power_Externo y Power_USB [Q5]
 
 
 ![](https://drive.google.com/uc?id=0BxV3wT28NKMVc2FiRXVKYURUc0U)
