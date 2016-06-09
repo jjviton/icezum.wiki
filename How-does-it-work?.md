@@ -15,6 +15,10 @@ Supongo que si estamos aquí, algo sabemos de esto... si queréis hablamos de el
 
 
 
+
+
+***
+
 ## ETAPA DE ALIMENTACIÓN
 
 Vamos con la parte inicial, la energía para que la placa 'ande'
@@ -38,24 +42,31 @@ La placa puede alimentarse desde el USB del PC, desde un Jack de alimentación e
 
 
 
-### 1. Protección de la entrada
-
-SMAJ bidirecional ([http://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smaj_datasheet.pdf](datasheet))
-
-Este Zener doble protege la placa de picos de tensión de entrada que nos podrían dañar el resto de placa. 
 
 
-### 2. Interruptor Mecánico de Power (SW3)
+
+#### Fase 1: Interruptor Mecánico de Power (SW3)
   .Si alimentamos la placa por UBS, este interruptor enciende los periféricos.
 
   .Si alimentamos por el Jack, enciende y apaga toda la placa.
 
   .Si tenemos ambas (USB y Jack) preferencia de alimentación por el Jack. interruptor controla la alimentación de los periféricos y si la lógica se alimenta desde el usb o externa.
 
+##### Protección de la entrada
+
+SMAJ bidirecional ([http://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smaj_datasheet.pdf](datasheet))
+
+Este Zener doble protege la placa de picos de tensión de entrada que nos podrían dañar el resto de placa. 
+
+
+### Fase 2: Protección contra inversión de polaridad. 
+
+
+[añadir comentarios de Eladio]
 
 
 
-## Fase 3: Interruptor electrónico [Q2]
+### Fase 3: Interruptor electrónico [Q2]
 
 ![](https://drive.google.com/uc?id=0BxV3wT28NKMVdmRIWmJTMmNCTDg)
 
@@ -72,7 +83,7 @@ Notar que los canal P, trabajan con tensiones negativas, es decir que si Vgs es 
 
 
 
-### Funcionamiento:
+#### Funcionamiento:
 
 .- Si SW3 está en Off, Vgs es 0 voltios (Vs = Vg; no circula corriente ni por la puerta, ni por los diodos  ) y por lo tanto Q2 está OFF.
 
@@ -83,7 +94,7 @@ Notar que los canal P, trabajan con tensiones negativas, es decir que si Vgs es 
 Esta etapa consigue que la tensión de entrada pase al punto etiquetado como ‘Power’ o que en este punto no tengamos tensión. (vamos, un interruptor chulo)
 
  
-## Fase 2: Protección contra inversión de polaridad. [añadir comentarios de Eladio]
+
 
 
 
@@ -98,8 +109,9 @@ Esta etapa consigue que la tensión de entrada pase al punto etiquetado como ‘
 
  
 
-## Fase 4: Comutador entre Power_Externo y Power_USB [Q5]
+### Fase 4: Comutador entre Power_Externo y Power_USB [Q5]
 
+Redibujo el esquema para ver un poco más claro como funciona.
 
 ![](https://drive.google.com/uc?id=0BxV3wT28NKMVc2FiRXVKYURUc0U)
 
