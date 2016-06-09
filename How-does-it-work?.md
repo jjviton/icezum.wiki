@@ -45,16 +45,16 @@ La placa puede alimentarse desde el USB del PC, desde un Jack de alimentación e
 
 
 
-#### Fase 1: Interruptor Mecánico de Power (SW3)
+#### Fase 1: Interruptor Mecánico de Power [SW3]
   .Si alimentamos la placa por UBS, este interruptor enciende los periféricos.
 
   .Si alimentamos por el Jack, enciende y apaga toda la placa.
 
-  .Si tenemos ambas (USB y Jack) preferencia de alimentación por el Jack. interruptor controla la alimentación de los periféricos y si la lógica se alimenta desde el usb o externa.
+  .Si tenemos ambas (USB y Jack) preferencia de alimentación por el Jack. Interruptor enciende los periféricos y si la lógica se alimenta desde el usb o externa.
 
 ##### Protección de la entrada
 
-SMAJ bidirecional ([http://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smaj_datasheet.pdf](datasheet))
+SMAJ bidirecional [D10]([http://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smaj_datasheet.pdf](datasheet))
 
 Este Zener doble protege la placa de picos de tensión de entrada que nos podrían dañar el resto de placa. 
 
